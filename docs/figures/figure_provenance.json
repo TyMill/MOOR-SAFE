@@ -1,0 +1,41 @@
+{
+  "generator": "tools/plot_publication.py",
+  "randomness": "none; exact archived input cases; no PRNG used in figure rendering",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "inputs_sha256": {
+    "tools/plot_publication.py": "1373fc1a3990921874200916b91a89da608d91785478bbda2a4e40ae888050dd",
+    "tools/audit_v091.py": "16d850e379680c5eeb80ad9ab01cd20d98a577571f8955a80e555c3fdabd3b69",
+    "tools/cost_diagnostic_v091.py": "880a5f41cb45caf216d1f0f31e840325cd91ffb8dec884425c7a02fbff066ad5",
+    "docs/audit_v091_tabular.json": "7461ec4133d3c89333de6a8f27593ef2e9accaac8d7e5385efd05272e3bea0b1",
+    "frozen_policy_v091.json": "62f4d25b37159cc03f904a5ca93175ee2f21f979368bccb34c5c5d3cb6b54a70",
+    "design_v091.json": "88f5fbec11818c3f3c562d714c6bac965d76672dccb74d35882d417863a8d43f",
+    "results/test_eval_v091/cases.csv": "d088ad7a557caa746c9bec2d8b88725be3edc68b4b08378c867e69b2681dbaef",
+    "results/test_v091/report.json": "28bd71cf129d63077ebd9b05cd67243c1deccd280a14920ae55fe72cf319326c",
+    "results/cal_lock_v091/cases.csv": "9f5912b34d29fe4fe48e3cb802d78f020298113708872efb823b13baffd462bd",
+    "results/surrogate_smoke_v081/design.csv": "a623a9b4d0f04dca932254a607b1a0cc19a6dc7a4183f3bc204a3b87a3eb08d6",
+    "results/surrogate_remaining_v081/design.csv": "d550a9dc820f4cdbc8cf436a424026292875544f34437ab6e847bf72d0686407"
+  },
+  "outputs_sha256": {
+    "figure1_protocol.pdf": "05189f69647392823b10e94f23afd0dccc7f379aeda600ded0723926a8bf22da",
+    "figure1_protocol.png": "80f68e1a8fc96554a2dd42a273ecd4c2c1c29214692938c055c69f50decab8d9",
+    "figure1_protocol.svg": "ac0f4088c7d49fe300033fb362e0b784af200b2a0f88212472241ef476bd0869",
+    "figure2_test_decisions.pdf": "0d0292bfac39d2c5e8525d4fa193b3ce0c2f7f1246c664f3557d5d009ca1da5f",
+    "figure2_test_decisions.png": "49d1f53f5d035ba99c5c1571d3864fe1f93ab7eaffe94c77452e107bd786fdfc",
+    "figure2_test_decisions.svg": "10151da2b0c88ac3c3a029d10685d290c3eefd8025946844365258eae3b9ef86",
+    "figure3_risk_coverage.pdf": "a50d7a9ff3913c122e9ca64f4ea053e8073c1e685f862979b98513c4102f76c7",
+    "figure3_risk_coverage.png": "f23550bfebafcd5106a451ad22317d175b55b44d6a7248351bfe351bb44cbeb9",
+    "figure3_risk_coverage.svg": "48cdcee42441e73748adc83fc64f75c2a64795793b4d110001609eb710c5f32b",
+    "figure4_solver_cost.pdf": "1b53eefcd7538dc4bd7b3d30ab1f80b0f4b228c599f0967c3629b2c32c7d3c55",
+    "figure4_solver_cost.png": "9f0e704f8b483cf41831374d6f68e9da76a12c7569cf1a8b93933ae8a5cd3058",
+    "figure4_solver_cost.svg": "162e05acff03ef3c62767c30f70d472342e668e273212c53bccee315dcccfac8",
+    "figureS1_design.pdf": "94901c4b6400f079009e6879636fef9f0dff83a5df14f3217fe31336440c7e2d",
+    "figureS1_design.png": "34d720dc4c793170aa78e7c025235e238577d0172906b5645f594bf83b28f04b",
+    "figureS1_design.svg": "3fd95229de11c8502a113e32a372653157bb6eed2745882f5d933537bfd7e8df",
+    "figureS2_calibration.pdf": "5a2139fa0a8ed347e3ad708109bf8a025c020ef91125df55489f2f64a2cb78c9",
+    "figureS2_calibration.png": "df1d7e48178f10d2203e5500327723514fa9da24bde1722f0ffcf7258111e1ac",
+    "figureS2_calibration.svg": "b42f09b54c1a80d9b9f5f05bc4418ce48f81d16adb5129877bed5ecb10e73f18"
+  }
+}

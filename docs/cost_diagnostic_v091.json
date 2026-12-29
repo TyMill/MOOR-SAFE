@@ -1,0 +1,26 @@
+{
+  "scope": "post hoc counterfactual accounting; not measured deployment speedup",
+  "inputs_sha256": {
+    "docs/audit_v091_tabular.json": "7461ec4133d3c89333de6a8f27593ef2e9accaac8d7e5385efd05272e3bea0b1",
+    "results/test_eval_v091/cases.csv": "d088ad7a557caa746c9bec2d8b88725be3edc68b4b08378c867e69b2681dbaef",
+    "results/test_v091/report.json": "28bd71cf129d63077ebd9b05cd67243c1deccd280a14920ae55fe72cf319326c"
+  },
+  "test_cases": 120,
+  "accepted": 67,
+  "deferred": 53,
+  "test_solver_hours": 9.129698507778683,
+  "accepted_solver_hours": 5.084073679213179,
+  "deferred_solver_hours": 4.045624828565503,
+  "counterfactual_avoidable_solver_fraction": 0.5568720231978579,
+  "pilot_plus_calibration_solver_hours": 5.837022675775289,
+  "pilot_calibration_plus_validation_solver_hours": 14.966721183553972,
+  "illustrative_avoided_solver_hours_per_future_case": 0.04236728066010983,
+  "illustrative_break_even_future_cases_fit_and_calibration_only": 138,
+  "illustrative_break_even_future_cases_including_validation": 354,
+  "assumptions": [
+    "Unchanged frozen policy and future cases with exactly the same aggregate cost/decision distribution as this held-out sample.",
+    "Serial summed solver wall times are used as resource proxies, not elapsed parallel campaign time.",
+    "Zero surrogate evaluation, data handling, monitoring, revalidation and orchestration costs; these are not measured.",
+    "No new solver runs, seed draws, threshold selection or simulation avoidance occurred."
+  ]
+}

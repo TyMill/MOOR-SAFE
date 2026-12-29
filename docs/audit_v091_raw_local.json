@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "scope": "fixed synthetic input distribution, illustrative threshold, 60\u2013300 s window; not structural certification",
+  "audit_level": "raw_binary_and_tabular",
+  "raw_binary_cases_verified": 204,
+  "partition_counts": {
+    "train": 24,
+    "calibration": 60,
+    "test": 120
+  },
+  "unique_seeds": 204,
+  "unique_output_hashes": 204,
+  "reconstructed_ols": [
+    1324.6300114583332,
+    101.84893229166667,
+    -1.2451364583333353
+  ],
+  "exploratory_leave_one_group_out_cv": {
+    "mean": {
+      "rmse_kN": 152.4080204975692,
+      "mae_kN": 126.79756202651517
+    },
+    "ols": {
+      "rmse_kN": 77.51933527880448,
+      "mae_kN": 56.27684171809128
+    }
+  },
+  "conformal": {
+    "n": 60,
+    "rank": 58,
+    "margin_kN": 78.69136782492387
+  },
+  "test": {
+    "n": 120,
+    "accepted": 67,
+    "coverage": 0.5583333333333333,
+    "false_accepts": 0,
+    "conditional_risk_upper_95": 0.043727554781889444,
+    "criterion_met": true,
+    "marginal_bound_misses": 6,
+    "observed_at_or_below_threshold": 109,
+    "observed_at_or_below_threshold_deferred": 42
+  },
+  "diagnostic_ungated_ols": {
+    "accepted": 89,
+    "false_accepts": 1,
+    "coverage": 0.7416666666666667,
+    "conditional_risk_upper_95": 0.052193770838550535
+  },
+  "solver_wall_hours_sum": {
+    "train": 1.8746473633911227,
+    "calibration": 3.9623753123841663,
+    "test": 9.129698507778683
+  },
+  "test_median_solver_wall_seconds": 242.17194325011224,
+  "warning_counts_per_run": [
+    12
+  ],
+  "training_reused_runs": 1,
+  "unverified": [
+    "physical validation; real-site or extreme-load generalization",
+    "time of freeze relative to testing is not proven by a later repository commit",
+    "original executable and source archive bytes; full input-deck manifest verification",
+    "PRNG stream construction is not reconstructed; archived design and seeds are preserved"
+  ]
+}

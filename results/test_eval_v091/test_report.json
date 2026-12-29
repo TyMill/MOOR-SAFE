@@ -1,0 +1,14 @@
+{
+  "n": 120,
+  "accepted": 67,
+  "coverage": 0.5583333333333333,
+  "false_accepts": 0,
+  "conditional_risk_estimate": 0.0,
+  "conditional_risk_upper": 0.043727554781889444,
+  "confidence": 0.95,
+  "risk_target": 0.05,
+  "criterion_met": true,
+  "marginal_bound_misses": 6,
+  "calibration_lock_sha256": "1d8f37de7bd44e60a1751097ce008f8d629dd823732cab34a3e48bc1fd26430c",
+  "scope": "synthetic short-window simulator distribution only"
+}

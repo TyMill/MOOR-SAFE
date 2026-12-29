@@ -1,0 +1,3 @@
+case,group,partition,hs_m,tp_s,heading_deg,wind_mps,seed
+cal_000,cal_000,calibration,3.332425,9.61422,0.0,8.0,1557719418
+cal_001,cal_001,calibration,3.593589,11.20092,0.0,8.0,1412506770

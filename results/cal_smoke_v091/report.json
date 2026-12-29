@@ -1,0 +1,113 @@
+{
+  "status": "completed",
+  "scope": "prospective synthetic-domain short-window load screening; no physical certification",
+  "mode": "smoke",
+  "campaign_version": "0.9.1",
+  "design_sha256": "88f5fbec11818c3f3c562d714c6bac965d76672dccb74d35882d417863a8d43f",
+  "shard": 0,
+  "shards": 1,
+  "duration_s": 300,
+  "windows_s": [
+    0,
+    60,
+    120
+  ],
+  "design": [
+    {
+      "case": "cal_000",
+      "group": "cal_000",
+      "partition": "calibration",
+      "hs_m": 3.332425,
+      "tp_s": 9.61422,
+      "heading_deg": 0.0,
+      "wind_mps": 8.0,
+      "seed": 1557719418
+    },
+    {
+      "case": "cal_001",
+      "group": "cal_001",
+      "partition": "calibration",
+      "hs_m": 3.593589,
+      "tp_s": 11.20092,
+      "heading_deg": 0.0,
+      "wind_mps": 8.0,
+      "seed": 1412506770
+    }
+  ],
+  "archive_sha256": "2cc0d00409d43b28a79916950d840da63c93797de610a9870e08c1e9fb755fa2",
+  "script_sha256": "62ca8ff5b854572266938ce60c8ffd1f6cb214f933729368abaa226a685dc667",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.9 (v3.13.9:8183fa5e3f7, Oct 14 2025, 10:27:13) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "runs": [
+    {
+      "case": "cal_000",
+      "group": "cal_000",
+      "partition": "calibration",
+      "hs_m": 3.332425,
+      "tp_s": 9.61422,
+      "heading_deg": 0.0,
+      "wind_mps": 8.0,
+      "seed": 1557719418,
+      "status": "completed",
+      "wall_s": 249.26728533301502,
+      "returncode": 0,
+      "warnings": 12,
+      "linear_initializations": 3,
+      "ic_convergence_reported": true,
+      "ic_time_s": 48.4,
+      "ic_tolerance_pct": 1.0,
+      "warning_lines": [
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 1, blade 1)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 2, blade 1)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 3, blade 1)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 4, blade 1)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 1, blade 2)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 2, blade 2)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 3, blade 2)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 4, blade 2)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 1, blade 3)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 2, blade 3)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 3, blade 3)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 4, blade 3)"
+      ],
+      "output_sha256": "31b6601eb4fb03dc0917056f1d4fdc04c3868859ecbc8ee54cd705709df3ba69",
+      "samples": 24001
+    },
+    {
+      "case": "cal_001",
+      "group": "cal_001",
+      "partition": "calibration",
+      "hs_m": 3.593589,
+      "tp_s": 11.20092,
+      "heading_deg": 0.0,
+      "wind_mps": 8.0,
+      "seed": 1412506770,
+      "status": "completed",
+      "wall_s": 258.6503708339296,
+      "returncode": 0,
+      "warnings": 12,
+      "linear_initializations": 3,
+      "ic_convergence_reported": true,
+      "ic_time_s": 48.4,
+      "ic_tolerance_pct": 1.0,
+      "warning_lines": [
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 1, blade 1)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 2, blade 1)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 3, blade 1)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 4, blade 1)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 1, blade 2)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 2, blade 2)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 3, blade 2)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 4, blade 2)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 1, blade 3)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 2, blade 3)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 3, blade 3)",
+        "Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 4, blade 3)"
+      ],
+      "output_sha256": "a0d36d35d2c0e80f83bdadab09adb6791fcf5d02f73eb78f25767f638845eda8",
+      "samples": 24001
+    }
+  ],
+  "exe_sha256": "26aa220a7f607587324ef5d3a01eb1805168b9523b5d94198505f2c84165255e",
+  "version": "\n **************************************************************************************************\n OpenFAST\n\n Copyright (C) 2026 National Renewable Energy Laboratory\n Copyright (C) 2026 Envision Energy USA LTD\n\n This program is licensed under Apache License Version 2.0 and comes with ABSOLUTELY NO WARRANTY.\n See the \"LICENSE\" file distributed with this software for details.\n **************************************************************************************************\n\n OpenFAST-v5.0.0\n Compile Info:\n  - Compiler: GCC version 16.2.0\n  - Architecture: 64 bit\n  - Precision: single\n  - OpenMP: No\n  - Date: Sep 13 2026\n  - Time: 21:39:32\n Execution Info:\n  - Date: 12/07/2026\n  - Time: 23:00:48+0100\n\n\n  OpenFAST terminated normally.\n\n"
+}

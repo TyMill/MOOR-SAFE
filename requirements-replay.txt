@@ -1,0 +1,7 @@
+# Tested versions for the lightweight tabular/binary audit and figures.
+numpy==2.3.5
+matplotlib==3.10.8
+# Required for verifying the original OpenFAST input manifest through archived patch functions.
+scipy==1.17.0
+# Optional for document reconstruction (also requires Pandoc CLI).
+python-docx==1.2.0

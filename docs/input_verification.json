@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "expected_cases": 204,
+  "case_manifests_verified": 204,
+  "patched_files_verified": 612,
+  "work_decks_verified": 204,
+  "legacy_deck_substitutions": 1,
+  "missing_work_decks": [],
+  "issues": [],
+  "issue_count": 0,
+  "executable": {
+    "expected_sha256": "26aa220a7f607587324ef5d3a01eb1805168b9523b5d94198505f2c84165255e",
+    "actual_sha256": "26aa220a7f607587324ef5d3a01eb1805168b9523b5d94198505f2c84165255e",
+    "status": "MATCH"
+  },
+  "source_archive": {
+    "expected_sha256": "2cc0d00409d43b28a79916950d840da63c93797de610a9870e08c1e9fb755fa2",
+    "actual_sha256": "2cc0d00409d43b28a79916950d840da63c93797de610a9870e08c1e9fb755fa2",
+    "status": "MATCH"
+  },
+  "base_files_expected": 76,
+  "base_files_verified": 76,
+  "scope": "Bytes of identified files at verification, not historical timing, physical validity or solver rerun. Work folders checked against listed input files only."
+}

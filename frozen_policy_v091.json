@@ -1,0 +1,24 @@
+{
+  "model": "linear OLS",
+  "features": [
+    "hs_m",
+    "tp_s"
+  ],
+  "target": "fairlead_system_peak_N",
+  "target_scale": "kN",
+  "start_s": 60,
+  "end_s": 300,
+  "intercept_kN": 1324.6300114583332,
+  "coefficients": [
+    101.84893229166669,
+    -1.2451364583333326
+  ],
+  "training_archive_sha256": "9152f713381df56a590d2166be4db89a63666b9c6c060b82d4b4a8c32c17193f",
+  "design_sha256": "88f5fbec11818c3f3c562d714c6bac965d76672dccb74d35882d417863a8d43f",
+  "alpha_marginal": 0.05,
+  "illustrative_threshold_kN": 1700.0,
+  "conditional_risk_target": 0.05,
+  "confidence": 0.95,
+  "calibration_n": 60,
+  "test_n": 120
+}
