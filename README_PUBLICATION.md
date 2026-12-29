@@ -1,12 +1,17 @@
 # MOOR-SAFE v1.0.0 — reproduction of the fixed mooring screening experiment
 
-Work from this publication directory for all commands below. The campaign protocol is v0.9.1. The earlier pilot was v0.8.1. Directory and script names retain these identifiers.
+Run all commands from the repository root or the extracted directory containing `SHA256SUMS.txt`. In Supplementary material 2 this directory is named `publication`. The campaign protocol is v0.9.1. The earlier pilot was v0.8.1. Directory and script names retain these identifiers.
 
 The case tables and decisions refer to OC4-DeepCwind, fixed geometry, steady 8 m/s wind, zero-degree waves, MD40, and sampled peak fairlead force over 60–300 s. The threshold is illustrative. No new solver run or threshold selection is required. This is a research reproducibility package. It does not certify engineering safety.
 
 ## Replay
 
-From the unpacked package root in an isolated Python 3.12 environment, check SHA256SUMS.txt before regenerating any files. On macOS use shasum -a 256 -c SHA256SUMS.txt. The recorded Python package versions are in requirements-replay.txt. Run without Python optimisation so consistency assertions remain enabled.
+Check the manifest from the same revision before regenerating any files. On macOS run `shasum -a 256 -c SHA256SUMS.txt`. On Linux run `sha256sum -c SHA256SUMS.txt`. Every listed file should pass. The archived release and the current branch have separate manifests because the documentation has changed.
+
+Create an isolated Python 3.12 environment on macOS or Linux. Run without Python optimisation so consistency assertions remain enabled.
+
+    python3.12 -m venv .venv
+    source .venv/bin/activate
 
     python -m pip install -r requirements-replay.txt
     python tools/audit_v091.py
@@ -30,4 +35,8 @@ For another raw binary check, use python tools/audit_v091.py --raw --raw-root "/
 
 For the other check run python3 tools/verify_moor_mac.py --project-root "/path/to/original/project". It expects the original MOOR-SAFE_results_v03.zip, executable, input manifests, patched files and work directories. See --help for overrides. This script uses the standard library only and writes a timestamped JSON to Downloads. It neither runs the simulator nor makes network requests. PASS requires every checked file. PARTIAL reports missing work trees. CHECK_REQUIRED or INCOMPLETE calls for examination of the JSON. The separate local report docs/input_verification.json records PASS for the executable and source archive digests, all 76 base files, 204 case manifests, 612 patched files and all listed inputs in 204 work directories. One reused pilot run was checked at its legacy location. The earlier raw and tabular reports retain their original scope and are preserved byte for byte. Their lists of outstanding items predate this separate check. File integrity at the time of inspection cannot establish when a simulation ran or when a decision was frozen.
 
-This lightweight package omits the original binary output archive, executable, work trees and third-party model inputs. Availability of these inputs and applicable redistribution rights must be assessed separately. The source of the archived campaign is https://github.com/TyMill/MOOR-SAFE/tree/9c3d7badfa38b9f5e0d1e3e760417003c359a38e .
+This lightweight package omits the original binary output archive, executable, work trees and third-party model inputs. Availability of these inputs and applicable redistribution rights must be assessed separately.
+
+## Archived version
+
+The [v1.0.0 source tree](https://github.com/TyMill/MOOR-SAFE/tree/v1.0.0) corresponds to the [Zenodo software release](https://doi.org/10.5281/zenodo.25759730). The [scenario design](design_v091.json) and [frozen policy](frozen_policy_v091.json) record the inputs and decision parameters used in the replay.
